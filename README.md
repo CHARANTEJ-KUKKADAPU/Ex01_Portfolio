@@ -32,10 +32,10 @@ Use Flexbox for responsive layout design across desktop and mobile screens.
 Add hover effects and transitions for interactivity.
 
 ### STEP 9
-Add images and media (`assets/avatar.svg`).
+Add images and media (`assets/profile.jpg`).
 
 ### STEP 10
-Use optimized SVG graphics for a clean, lightweight look.
+Use optimized portrait media with clean framing (`object-fit: cover`).
 
 ### STEP 11
 Open `index.html` in a browser to check layout and functionality.
@@ -94,8 +94,8 @@ Upload to GitHub / GitHub Pages for free hosting.
           </div>
           <div class="hero-media">
             <img
-              src="assets/avatar.svg"
-              alt="Minimalist profile illustration"
+              src="assets/profile.jpg"
+              alt="Kukkadapu Charan Tej"
               width="240"
               height="240"
             />
@@ -363,6 +363,10 @@ body {
 
 .hero-media img {
   display: block;
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  object-position: top center;
   border-radius: 24px;
   border: 1px solid var(--border);
   background: var(--surface);
