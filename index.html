@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ex01 - Portfolio | Kukkadapu Charan Tej</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">
+          <span class="tag">EX.01</span>
+          <span class="brand-name">Charan Tej</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Kukkadapu Charan Tej</h1>
+            <p class="lead">
+              Computer Science undergraduate focused on clean web interfaces,
+              responsive design, and practical software engineering.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn-primary">View Projects</a>
+              <a href="#contact" class="btn-secondary">Get in Touch</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img
+              src="assets/avatar.svg"
+              alt="Minimalist profile illustration"
+              width="240"
+              height="240"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="card">
+            <p class="eyebrow">About</p>
+            <h2>Design with clarity and restraint</h2>
+            <p class="body-text">
+              I enjoy building fast, accessible web applications using modern HTML,
+              CSS Flexbox, JavaScript, and React. My focus is on structured layouts,
+              readable typography, and dependable code.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Core Skills</h2>
+          <div class="skills-list">
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3 &amp; Flexbox</span>
+            <span class="skill-pill">JavaScript (ES6+)</span>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects</h2>
+          <div class="projects-grid">
+            <article class="card project-card">
+              <span class="project-tag">React</span>
+              <h3>Simple Calculator</h3>
+              <p class="body-text">
+                A responsive arithmetic calculator with keyboard input support,
+                expression history, and a safe token parser.
+              </p>
+            </article>
+
+            <article class="card project-card">
+              <span class="project-tag">React Hooks</span>
+              <h3>Image Carousel</h3>
+              <p class="body-text">
+                An interactive slide viewer built with useState and useEffect,
+                supporting auto-rotation, dot indicators, and keyboard arrows.
+              </p>
+            </article>
+
+            <article class="card project-card">
+              <span class="project-tag">React Router</span>
+              <h3>BMI Calculator</h3>
+              <p class="body-text">
+                A multi-route health metric app validating height and weight inputs
+                to classify BMI status with a visual scale.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="card contact-card">
+            <div class="contact-info">
+              <p class="eyebrow">Contact</p>
+              <h2>Let's Connect</h2>
+              <p class="body-text">
+                Open to academic collaborations, web development projects, and
+                technical discussions.
+              </p>
+              <ul class="contact-list">
+                <li><strong>Email:</strong> charanteja3530@gmail.com</li>
+                <li><strong>GitHub:</strong> github.com/CHARANTEJ-KUKKADAPU</li>
+                <li><strong>Register No:</strong> 212224040167</li>
+              </ul>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Your name" required />
+
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="you@example.com" required />
+
+              <label for="message">Message</label>
+              <textarea id="message" rows="3" placeholder="Write a brief message"></textarea>
+
+              <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; 2026 Portfolio</span>
+        <span class="footer-identity">KUKKADAPU CHARAN TEJ | 212224040167</span>
+      </div>
+    </footer>
+  </body>
+</html>
