@@ -1,5 +1,5 @@
 # Ex01 Portfolio
-## Date: 08-04-2026
+## Date: 08-12-2026
 ## Name : KUKKADAPU CHARAN TEJ
 ## Reg No : 212224040167
 
@@ -579,7 +579,9 @@ body {
 ```
 
 ## OUTPUT
-The responsive Portfolio webpage renders a sticky navigation header, Hero introduction with profile graphic, About section, Skills pills, Flexbox Projects showcase, Contact section with inquiry form, and a footer displaying `KUKKADAPU CHARAN TEJ | 212224040167`.
+
+<img width="1200" height="2000" alt="image" src="https://github.com/user-attachments/assets/6dbe1b49-8881-4016-a65b-3ae1a6531215" />
+
 
 ## RESULT
 The program for creating Portfolio using HTML and CSS is executed successfully.
